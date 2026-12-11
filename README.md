@@ -1,0 +1,29 @@
+# Crux35 antenna mounts
+
+3D-printable antenna mounts for the Happymodel Crux35 (3.5", 150 mm wheelbase).
+Designed in SolidCraft; each part ships as `.stl` (print), `.step` (CAD) and `.sc` (parametric source).
+
+## VTX antenna mount (`vtx-antenna-mount/`)
+Snaps onto the two rear standoffs (4 mm, 20 mm apart) between the frame plates.
+
+- Holds a VTX antenna with a 4 mm plastic stem (27 mm long) and a 38 mm bare pigtail.
+- Closed 2.6 mm coax tunnel for the bare pigtail behind the poles, then a 4.15 mm stem socket (20 mm grip) with a stop.
+- Tube angled 45° up, on the centerline, clear of the props.
+- 10 × 6 mm arched channel underneath for XT30 power leads.
+- Clip block 17 mm tall (3–20 mm above the bottom plate; assumes 22 mm between plates).
+
+Install: feed the U.FL connector in from the rear of the tube, then push the clips onto the poles from behind.
+Print: PETG or TPU, standing on the clip bottoms, no supports.
+
+Key parameters: `clip_h`, `ant_z`, `ant_ang`, `coax_free`, `stem_grip`, `cable_w`, `cable_h`, `fit`, `snap_gap`.
+
+## ELRS T-antenna holder (`elrs-t-holder/`)
+Replaces the stock top-plate ELRS holder (without its center tube).
+
+- Screws onto the two rear standoffs on top of the top plate (M2, ~2 mm longer than stock).
+- Two flat legs, in line with the screws, end in 1.8 mm loops that hold the T crossbar left–right.
+- Rounded inside corners.
+
+Print: TPU, flat, no supports.
+
+Key parameters: `hole_sp`, `tab_sp`, `loop_y`, `loop_od`, `arm_d`.
