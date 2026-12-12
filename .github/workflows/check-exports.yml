@@ -21,7 +21,7 @@ jobs:
       run:
         shell: bash
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Install solidcraft-cli ${{ env.SOLIDCRAFT_VERSION }}
         run: |
@@ -32,7 +32,7 @@ jobs:
           curl -fsSLO "$url/$pkg.zip"
           curl -fsSLO "$url/SHA256SUMS.txt"
           grep " $pkg.zip\$" SHA256SUMS.txt | sha256sum -c -
-          unzip -q "$pkg.zip"
+          7z x -y -bso0 "$pkg.zip"
           echo "$RUNNER_TEMP/$pkg" >> "$GITHUB_PATH"
 
       - name: Check exports
