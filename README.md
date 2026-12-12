@@ -9,13 +9,13 @@ Snaps onto the two rear standoffs (4 mm, 20 mm apart) between the frame plates.
 - Holds a VTX antenna with a 4 mm plastic stem (27 mm long) and a 38 mm bare pigtail.
 - Closed 3.6 mm coax tunnel for the bare pigtail behind the poles (wide enough for the U.FL/IPEX plug to pass), then a 4.15 mm stem socket (20 mm grip) with a stop.
 - Tube angled 45° up, on the centerline, clear of the props.
-- 10 × 6 mm arched channel underneath for XT30 power leads.
+- Flat bottom.
 - Clip block 17 mm tall (3–20 mm above the bottom plate; assumes 22 mm between plates).
 
 Install: feed the U.FL connector in from the rear of the tube, then push the clips onto the poles from behind.
 Print: PETG or TPU, standing on the clip bottoms, no supports.
 
-Key parameters: `clip_h`, `ant_z`, `ant_ang`, `coax_free`, `coax_bore`, `stem_grip`, `cable_w`, `cable_h`, `fit`, `snap_gap`.
+Key parameters: `clip_h`, `ant_z`, `ant_ang`, `coax_free`, `coax_bore`, `stem_grip`, `fit`, `snap_gap`.
 
 ## ELRS T-antenna holder (`elrs-t-holder/`)
 Replaces the stock top-plate ELRS holder (without its center tube).
