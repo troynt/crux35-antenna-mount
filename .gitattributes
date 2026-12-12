@@ -1,0 +1,5 @@
+# Exports are checked byte for byte against fresh ones, so keep them exactly as written.
+*.step -text
+*.stl binary
+*.sc binary
+*.sh text eol=lf

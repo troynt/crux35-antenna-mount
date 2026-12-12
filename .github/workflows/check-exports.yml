@@ -1,0 +1,39 @@
+name: Check exports
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check-exports:
+    name: Exports match .sc designs
+    # Exports are compared byte for byte, and SolidCraft's Linux build rounds
+    # differently, so check on the same platform and version they are made with.
+    runs-on: windows-latest
+    env:
+      SOLIDCRAFT_VERSION: 0.48.1
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install solidcraft-cli ${{ env.SOLIDCRAFT_VERSION }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          url="https://github.com/tangency-labs/solidcraft/releases/download/v${SOLIDCRAFT_VERSION}"
+          pkg="solidcraft-${SOLIDCRAFT_VERSION}-windows-x64-portable"
+          curl -fsSLO "$url/$pkg.zip"
+          curl -fsSLO "$url/SHA256SUMS.txt"
+          grep " $pkg.zip\$" SHA256SUMS.txt | sha256sum -c -
+          unzip -q "$pkg.zip"
+          echo "$RUNNER_TEMP/$pkg" >> "$GITHUB_PATH"
+
+      - name: Check exports
+        run: scripts/check-exports.sh

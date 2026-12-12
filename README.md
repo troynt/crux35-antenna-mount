@@ -3,6 +3,9 @@
 3D-printable antenna mounts for the Happymodel Crux35 (3.5", 150 mm wheelbase).
 Designed in SolidCraft; each part ships as `.stl` (print), `.step` (CAD) and `.sc` (parametric source).
 
+CI rebuilds every `.sc` with `solidcraft-cli` 0.48.1 on Windows and fails if the committed `.step`/`.stl` differ from a fresh export.
+After editing a design, regenerate its exports with `scripts/check-exports.sh --update` (Git Bash, same CLI version).
+
 ## VTX antenna mount (`vtx-antenna-mount/`)
 Snaps onto the two rear standoffs (4 mm, 20 mm apart) between the frame plates.
 
