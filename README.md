@@ -10,7 +10,7 @@ After editing a design, regenerate its exports with `scripts/check-exports.sh --
 Snaps onto the two rear standoffs (4 mm, 20 mm apart) between the frame plates.
 
 - Holds a VTX antenna with a 4 mm plastic stem (27 mm long) and a 38 mm bare pigtail.
-- Closed 3.6 mm coax tunnel for the bare pigtail behind the poles (wide enough for the U.FL/IPEX plug to pass), then a 4.15 mm stem socket (20 mm grip) with a stop.
+- Closed 3.6 mm coax tunnel for the bare pigtail behind the poles (wide enough for the U.FL/IPEX plug to pass), then a 4.15 mm stem socket (28 mm grip) with a stop.
 - Tube angled 45° up, on the centerline, clear of the props.
 - Flat bottom, 6 mm clear of the bottom plate so the XT30 connector fits underneath.
 - Clip block 14 mm tall (6–20 mm above the bottom plate; assumes 22 mm between plates).
